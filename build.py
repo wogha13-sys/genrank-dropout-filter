@@ -672,11 +672,27 @@ def fanfandaero_combo(results: list[dict]) -> dict:
 
 
 # ── OG 이미지 ────────────────────────────────────────────────────────
+# OG 이미지용 한글 폰트: 환경변수 → 로컬 개발 환경 → 저장소에 동봉한 서브셋(Noto Sans CJK KR, OFL) 순서로 찾는다.
+OG_FONT_CANDIDATES = [
+    os.environ.get("OG_FONT", ""),
+    "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.ttf",
+    str(STATIC / "fonts" / "NotoSansKR-OG-Regular.ttf"),
+]
+
+
+def find_og_font():
+    for p in OG_FONT_CANDIDATES:
+        if p and Path(p).is_file():
+            return p
+    return None
+
+
 def make_og_images():
     from PIL import Image, ImageDraw, ImageFont
 
-    font_path = "/usr/share/fonts/pickle-hwp/NotoSansCJKkr-Regular.ttf"
-    font_bold = font_path
+    font_bold = find_og_font()
+    if not font_bold:
+        return False  # 폰트가 없으면 호출부가 기존 OG 이미지를 유지한다
     outdir = DIST / "assets" / "og"
     ensure_dir(outdir)
 
@@ -1013,9 +1029,16 @@ def build_static():
 
 
 def main():
+    # 폰트가 없는 환경(GitHub Actions 등)에서도 OG 이미지가 사라지지 않도록 기존 산출물을 잠시 보관
+    og_dir = DIST / "assets" / "og"
+    og_backup = {p.name: p.read_bytes() for p in og_dir.glob("*.png")} if og_dir.is_dir() else {}
     clear_dist()
     build_static()
-    make_og_images()
+    if not make_og_images():
+        ensure_dir(og_dir)
+        for name, data in og_backup.items():
+            (og_dir / name).write_bytes(data)
+        print(f"OG 이미지: 한글 폰트가 없어 기존 이미지 {len(og_backup)}개를 유지했습니다.")
     build_index()
     build_programs_index()
     build_program_pages()

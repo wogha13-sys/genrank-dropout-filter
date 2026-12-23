@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dropout-filter.example.com/sitemap.xml
+Sitemap: https://wogha13-sys.github.io/genrank-dropout-filter/sitemap.xml
