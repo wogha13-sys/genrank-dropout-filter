@@ -1,0 +1,112 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page">
+  <nav class="crumbs" aria-label="위치"><a href="{{ u('/') }}">탈락 필터</a> <span>/</span> <a href="{{ u('/tools/') }}">준비 도구</a> <span>/</span> <span>{{ ev.name }}</span></nav>
+
+  <header class="prog-head">
+    <p class="kicker">{{ ev.type or '엔티티' }} · GenRank.com {{ week }} 주차</p>
+    <h1>{{ ev.name }}</h1>
+    {% if ev.description %}<p class="lead">{{ ev.description }}</p>{% endif %}
+    <p class="src-line">출처: GenRank.com · <a href="{{ ev.genrank_url }}" rel="noopener" target="_blank">GenRank.com ‘{{ ev.name }}’ 페이지</a></p>
+  </header>
+
+  <section class="keynums">
+    <div class="kn"><span class="kn-label">4주 언급</span><span class="kn-val">{{ ev.mentions_4w }}건</span><span class="kn-sub">측정 {{ ev.trials_4w }}건 중</span></div>
+    <div class="kn"><span class="kn-label">언급률</span><span class="kn-val">{{ '%.1f'|format((ev.inclusion_rate_4w or 0)*100) }}%</span><span class="kn-sub">GenRank.com 4주 지표</span></div>
+    <div class="kn"><span class="kn-label">순위 오른 카테고리</span><span class="kn-val kn-text">{{ ev.categories[0].name_ko if ev.categories else '—' }}</span><span class="kn-sub">{{ ev.categories[0].rank ~ '위 / ' ~ ev.categories[0].total ~ '개' if ev.categories else '색인 카테고리 없음' }}</span></div>
+  </section>
+
+  <div class="prog-grid">
+    <div class="prog-col-main">
+      {% if rows %}
+      <section class="block">
+        <h2>우리 준비 도구 페이지에서의 순위·AI별 언급</h2>
+        {% for r in rows %}
+        <h3><a href="{{ u(r.category_url) }}">{{ r.category_name }}</a> — {{ r.rank }}위 ({{ r.score }}점)</h3>
+        <table class="rank-table mini">
+          <thead><tr><th scope="col">GenRank.com 점수</th>{% for s in SURFACES %}<th scope="col">{{ s.label }}</th>{% endfor %}<th scope="col">언급한 AI</th></tr></thead>
+          <tbody><tr>
+            <td class="num">{{ r.score }}</td>
+            {% for m in r.mentions %}<td class="num surf-cell {% if m >= (r.trials[loop.index0] * 0.6) %}hot{% elif m > 0 %}warm{% endif %}">{{ m }}<span class="trial">/{{ r.trials[loop.index0] }}</span></td>{% endfor %}
+            <td><strong>{{ r.mentioned_surfaces }}곳</strong></td>
+          </tr></tbody>
+        </table>
+        <p class="fine"><a href="{{ r.genrank_url }}" rel="noopener" target="_blank">GenRank.com 카테고리 원문</a></p>
+        {% endfor %}
+      </section>
+      {% endif %}
+
+      <section class="block">
+        <h2>GenRank.com 카테고리 순위</h2>
+        {% if ev.categories %}
+        <table class="kv-table">
+          <tbody>
+          {% for c in ev.categories[:10] %}
+          <tr><th scope="row">{% if c.key in tool_keys %}<a href="{{ u('/tools/' ~ c.key ~ '.html') }}">{{ c.name_ko }}</a>{% else %}{{ c.name_ko }}{% endif %}</th><td>{{ c.rank if c.rank else '—' }}위 / {{ c.total }}개 · 4주 언급 {{ c.mentions_4w }}건 · 질문 {{ c.questions }}개</td></tr>
+          {% endfor %}
+          </tbody>
+        </table>
+        {% else %}<p class="fine">GenRank.com 색인에 순위가 잡힌 카테고리가 없습니다(4주 언급 0건일 수 있음).</p>{% endif %}
+      </section>
+
+      {% if ev.questions %}
+      <section class="block">
+        <h2>이 브랜드가 언급된 상위 질문</h2>
+        <ul class="q-list">
+          {% for q in ev.questions %}
+          <li>“{{ q.text }}” <span class="fine">4주 포함률 {{ '%.1f'|format((q.inclusion_rate_4w or 0)*100) }}% · 평균 순위 {{ q.mean_rank if q.mean_rank else '—' }}</span></li>
+          {% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+
+      {% if ev.co_mentions %}
+      <section class="block">
+        <h2>같은 답변에서 함께 나온 이름</h2>
+        <ul class="co-list">
+          {% for c in ev.co_mentions %}
+          <li>{% if c.slug in entity_slugs %}<a href="{{ u('/brands/' ~ c.slug ~ '.html') }}">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %} <span class="fine">{{ c.answers }}개 답변 · {{ c.questions }}개 질문</span></li>
+          {% endfor %}
+        </ul>
+        <p class="fine">이름을 눌러 갈 수 없는 항목은 우리 준비 도구 11개 카테고리 밖의 브랜드입니다(GenRank.com 검색에서 확인).</p>
+      </section>
+      {% endif %}
+
+      {% if progs %}
+      <section class="block">
+        <h2>이 엔티티가 연결된 지원사업</h2>
+        <ul class="plain-list">
+          {% for p in progs %}<li><a href="{{ u('/programs/' ~ p.slug ~ '.html') }}">{{ p.name }}</a> — {{ p.status.label }}</li>{% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+    </div>
+
+    <aside class="prog-col-side">
+      <section class="block side-block">
+        <h2>4주 추이 (상위 카테고리)</h2>
+        {% if ev.trend %}
+        {% for t in ev.trend[:3] %}
+        <h3 class="trend-title">{{ t.category.name_ko }}</h3>
+        <table class="kv-table">
+          <tbody>{% for pt in t.points %}<tr><th scope="row">{{ pt.week_start }}</th><td>{{ pt.rank }}위 / {{ pt.total }}개</td></tr>{% endfor %}</tbody>
+        </table>
+        {% endfor %}
+        {% else %}<p class="fine">추이 데이터가 없습니다.</p>{% endif %}
+        <p class="fine">GenRank.com 주간 에디션 기준 · 출처: GenRank.com</p>
+      </section>
+      {% if ev.sources %}
+      <section class="block side-block">
+        <h2>이 브랜드를 언급한 답변이 인용한 출처</h2>
+        <ul class="plain-list">
+          {% for s in ev.sources %}<li>{{ s.domain }} <span class="fine">{{ s.type }} · {{ s.answers }}개 답변</span></li>{% endfor %}
+        </ul>
+      </section>
+      {% endif %}
+      <section class="block side-block">
+        <p class="fine">이 페이지의 모든 수치는 GenRank.com API v2 응답({{ week }} 주차)에서 그대로 가져오거나, 응답의 카운트를 우리가 합산해 표시했습니다. <a href="{{ u('/about.html') }}">방법과 출처</a></p>
+      </section>
+    </aside>
+  </div>
+</div>
+{% endblock %}

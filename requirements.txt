@@ -1,0 +1,4 @@
+Jinja2>=3.1
+Pillow>=10
+# 테스트(e2e·parity)에만 필요
+playwright>=1.40

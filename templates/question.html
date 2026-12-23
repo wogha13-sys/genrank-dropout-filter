@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="wrap page">
+  <nav class="crumbs" aria-label="위치"><a href="{{ u('/') }}">탈락 필터</a> <span>/</span> <a href="{{ u('/tools/') }}">준비 도구</a> <span>/</span> <a href="{{ u(cv.key and '/tools/' ~ q.category_key ~ '.html' or '/tools/') }}">{{ q.category_name }}</a> <span>/</span> <span>질문</span></nav>
+
+  <header class="prog-head">
+    <p class="kicker">GenRank.com 질문 · {{ q.category_name }} · {{ q.week_start }} 주차</p>
+    <h1>“{{ q.text }}”</h1>
+    {% if q.consensus %}<p class="consensus"><span class="consensus-tag">6곳의 1순위</span> {{ q.consensus.sentence }}</p>{% endif %}
+    <p class="src-line">출처: GenRank.com · <a href="{{ q.genrank_url }}" rel="noopener" target="_blank">GenRank.com 질문 페이지</a> · <a href="{{ u('/tools/' ~ q.category_key ~ '.html') }}">{{ q.category_name }} 순위·비교</a></p>
+  </header>
+
+  <section class="block">
+    <h2>AI 6곳이 이 질문에 실제로 한 답</h2>
+    <div class="model-grid model-grid-wide">
+      {% for m in q.per_model %}
+      <article class="model-card">
+        <div class="mc-head"><span class="mc-label">{{ m.label }}</span><span class="mc-model">{{ m.model_id }}</span></div>
+        {% if m.top %}
+        <ol class="mc-top">
+          {% for e in m.top %}<li>{% if e.slug %}<a href="{{ u('/brands/' ~ e.slug ~ '.html') }}">{{ e.name }}</a>{% else %}{{ e.name }}{% endif %}</li>{% endfor %}
+        </ol>
+        {% endif %}
+        {% if m.full_text %}<p class="mc-full">{{ m.full_text }}</p>{% endif %}
+        {% if m.citations %}
+        <p class="mc-cites">인용 출처: {% for c in m.citations %}{% if c.url %}<a href="{{ c.url }}" rel="noopener" target="_blank">{{ c.domain }}</a>{% else %}{{ c.domain }}{% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</p>
+        {% endif %}
+      </article>
+      {% endfor %}
+    </div>
+    <p class="fine">응답 본문은 GenRank.com이 {{ q.week_start }} 주차에 측정한 원문입니다(길면 그대로). 측정 시점 이후 AI 서비스의 답은 달라질 수 있습니다. 출처: GenRank.com</p>
+  </section>
+
+  <section class="block">
+    <h2>같은 도구 카테고리의 다른 질문</h2>
+    <ul class="q-list">
+      {% for oq in cv.questions if oq.slug != q.slug %}
+      <li><a href="{{ u(oq.url) }}">{{ oq.text }}</a>{% if oq.consensus %}<span class="fine"> — {{ oq.consensus.sentence }}</span>{% endif %}</li>
+      {% endfor %}
+    </ul>
+    <p class="linked-line"><a href="{{ u('/tools/' ~ q.category_key ~ '.html') }}">{{ q.category_name }} 종합 순위와 AI별 언급 보기 →</a></p>
+  </section>
+</div>
+{% endblock %}

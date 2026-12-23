@@ -1,0 +1,105 @@
+{
+ "categories": [
+  {
+   "key": "software-ecommerce-platforms",
+   "name": "이커머스 플랫폼",
+   "stage": "온라인 판매 채널",
+   "when": "온라인에서 처음 팔기로 했을 때",
+   "why": "스마트스토어·쿠팡 같은 입점형과 Cafe24·Shopify 같은 자사몰 가운데 어디서 시작할지 정해야 합니다. 판판대로 온라인쇼핑몰 판매지원은 입점·상품등록이 끝난 플랫폼으로만 매칭되니, 신청 전에 채널부터 정해 두어야 합니다.",
+   "key_question": "e-commerce-platforms-easiest-beginners-launching-first-store-ko",
+   "programs": ["fanfandaero-onlineshoppingmall-2026", "fanfandaero-online-ad-2026", "fanfandaero-livecommerce-2026", "fanfandaero-content-2026", "fanfandaero-product-2026", "startup-ecommerce-2026", "modoo-2027", "leap-package-2027", "strong-smallbiz-2026", "local-smallbiz-2026"]
+  },
+  {
+   "key": "software-ecommerce-sitebuilders",
+   "name": "웹사이트 빌더",
+   "stage": "홈페이지·랜딩 페이지",
+   "when": "자사몰·포트폴리오·광고 랜딩이 필요할 때",
+   "why": "광고를 돌려도 상품·클래스·공연을 보여 줄 페이지가 없으면 신청서 심사에서 ‘온라인 역량’이 약해집니다. 지원사업으로 만드는 랜딩 페이지의 도구를 고를 때 봅니다.",
+   "key_question": "website-builders-small-businesses-ko",
+   "programs": ["modoo-2027", "initial-package-2027", "startup-univ-2027", "youth-academy-2027", "fanfandaero-online-ad-2026", "fanfandaero-detailpage-2026", "local-smallbiz-2026", "ifac-arts-2027"]
+  },
+  {
+   "key": "software-ecommerce-multichannel",
+   "name": "쇼핑몰 통합관리",
+   "stage": "주문·재고 통합관리",
+   "when": "오픈마켓 두 곳 이상에 동시에 팔 때",
+   "why": "온라인쇼핑몰 판매지원·물류 서비스에 붙으면 채널이 늘어납니다. 주문·재고를 한 번에 관리하는 도구의 AI 추천을 봅니다.",
+   "key_question": "ecommerce-multichannel-best-general-2",
+   "programs": ["leap-package-2027", "startup-ecommerce-2026", "fanfandaero-onlineshoppingmall-2026", "fanfandaero-logistics-2026"]
+  },
+  {
+   "key": "software-marketing-ads",
+   "name": "디지털 광고 플랫폼",
+   "stage": "광고 채널",
+   "when": "판판대로 광고 지원금을 어디에 쓸지 정할 때",
+   "why": "판판대로 온라인 홍보는 네이버·카카오, SNS 마케팅은 Meta(인스타그램·페이스북)가 기본 채널입니다. 같은 예산이라도 채널에 따라 결과가 달라 AI 추천과 실제 질문 답변을 함께 봅니다.",
+   "key_question": "ad-platforms-deliver-results-small-budget-ko",
+   "programs": ["fanfandaero-online-ad-2026", "fanfandaero-sns-2026", "fanfandaero-livecommerce-2026", "modoo-2027", "initial-package-2027", "startup-univ-2027", "youth-academy-2027", "strong-smallbiz-2026", "local-smallbiz-2026"]
+  },
+  {
+   "key": "software-ai-writing",
+   "name": "AI 글쓰기 도구",
+   "stage": "사업계획서·신청서 문장",
+   "when": "사업계획서·도전신청서·상세 카피를 쓸 때",
+   "why": "모두의 창업은 도전신청서, 창업패키지는 사업계획서가 심사의 첫 관문입니다. AI 글쓰기 도구의 추천과 ‘마케팅 카피’ 질문에서 누가 1순위인지 따로 봅니다.",
+   "key_question": "ai-writing-assistants-ko",
+   "programs": ["modoo-2027", "initial-package-2027", "leap-package-2027", "startup-univ-2027", "youth-academy-2027", "strong-smallbiz-2026", "local-smallbiz-2026", "fanfandaero-detailpage-2026", "fanfandaero-content-2026", "ifac-arts-2027"]
+  },
+  {
+   "key": "software-ai-image",
+   "name": "AI 이미지 생성기",
+   "stage": "제품·소재 이미지",
+   "when": "상세페이지·광고·썸네일 이미지가 필요할 때",
+   "why": "상세페이지·콘텐츠·상품 개선 지원을 받을 때 필요한 사진·시안을 먼저 만들어 둘 수 있습니다. 종합 1위와 ‘초보자’ 질문 1위가 다른 점을 같이 봅니다.",
+   "key_question": "ai-image-tools-beginners-ko",
+   "programs": ["fanfandaero-detailpage-2026", "fanfandaero-content-2026", "fanfandaero-product-2026", "fanfandaero-online-ad-2026", "fanfandaero-sns-2026", "fanfandaero-livecommerce-2026", "fanfandaero-onlineshoppingmall-2026", "initial-package-2027", "youth-academy-2027", "strong-smallbiz-2026", "ifac-arts-2027", "leap-package-2027", "modoo-2027"]
+  },
+  {
+   "key": "software-ai-video",
+   "name": "AI 비디오 도구",
+   "stage": "숏폼·홍보 영상",
+   "when": "라이브커머스 클립·숏폼 홍보 영상을 만들 때",
+   "why": "판판대로 콘텐츠 제작·라이브커머스는 숏폼 연계를 포함합니다. AI가 숏폼 도구와 영상 제작 도구를 어떻게 나눠 추천하는지 봅니다.",
+   "key_question": "ai-tools-short-form-video-content-ko",
+   "programs": ["fanfandaero-livecommerce-2026", "fanfandaero-content-2026", "fanfandaero-sns-2026", "ifac-arts-2027"]
+  },
+  {
+   "key": "software-finance-tax",
+   "name": "세금 신고 소프트웨어",
+   "stage": "부가세·종합소득세",
+   "when": "첫 부가세·종합소득세 신고를 앞두고",
+   "why": "지원금을 받아도 사업자라면 부가세·종합소득세 신고는 이어집니다. ‘개인사업자 부가세 신고’와 ‘프리랜서·자영업자 세금 신고’ 질문에서 AI 6곳이 각각 누구를 1순위로 꼽는지 비교합니다.",
+   "key_question": "finance-tax-best-general-2",
+   "programs": [],
+   "scope": "사업자로 신청하는 모든 지원사업에 공통"
+  },
+  {
+   "key": "services-professional-accounting",
+   "name": "세무회계 사무소",
+   "stage": "기장·세무 대행",
+   "when": "기장을 맡길지 직접 할지 정할 때",
+   "why": "창업패키지·지원사업 정산은 증빙이 핵심입니다. 세무사·세무법인 추천은 AI 6곳 사이에 의견이 가장 많이 갈리는 영역 중 하나라, 한 곳만 보고 정하지 말고 비교해 볼 필요가 있습니다.",
+   "key_question": "professional-accounting-best-startup-tax",
+   "programs": [],
+   "scope": "사업자로 신청하는 모든 지원사업에 공통"
+  },
+  {
+   "key": "software-hr-payroll",
+   "name": "급여 관리 소프트웨어",
+   "stage": "직원 급여·4대보험",
+   "when": "첫 직원을 채용할 때",
+   "why": "창업패키지·창업중심대학의 현물 자부담은 대표·직원 인건비로 인정됩니다. 직원을 두고 급여 명세·4대보험 계산을 해야 할 때 봅니다.",
+   "key_question": "payroll-software-small-businesses-ko",
+   "programs": ["initial-package-2027", "leap-package-2027", "startup-univ-2027"]
+  },
+  {
+   "key": "services-freelance",
+   "name": "프리랜서·긱 플랫폼",
+   "stage": "외주 맡기기",
+   "when": "모두의 창업 200만 원 외주용역비로 개발·디자인을 맡길 때",
+   "why": "모두의 창업 1라운드 창업활동자금은 외주용역비(앱·웹 개발, 디자인, 영상 제작)로 쓸 수 있습니다. 어디서 외주를 구하는지 AI 6곳의 답을 봅니다.",
+   "key_question": "freelance-best-general-2",
+   "programs": ["modoo-2027", "initial-package-2027", "fanfandaero-product-2026"]
+  }
+ ]
+}

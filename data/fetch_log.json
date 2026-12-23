@@ -1,0 +1,1338 @@
+{
+ "fetched_at": "2026-12-23T08:32:31+00:00",
+ "week_start": "2026-12-20",
+ "api_calls": [
+  {
+   "path": "/runs",
+   "status": 200
+  },
+  {
+   "path": "/models",
+   "status": 200
+  },
+  {
+   "path": "/categories",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ecommerce-platforms/rankings",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ecommerce-platforms/matrix",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ecommerce-platforms/questions",
+   "status": 200
+  },
+  {
+   "path": "/questions/e-commerce-platforms-easiest-beginners-launching-first-store-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/ecommerce-platforms-best-general-3/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/e-commerce-platforms-budget-friendly-run-store-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ecommerce-sitebuilders/rankings",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ecommerce-sitebuilders/matrix",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ecommerce-sitebuilders/questions",
+   "status": 200
+  },
+  {
+   "path": "/questions/website-builders-small-businesses-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/website-builders-offer-value-money-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ecommerce-multichannel/rankings",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ecommerce-multichannel/matrix",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ecommerce-multichannel/questions",
+   "status": 200
+  },
+  {
+   "path": "/questions/ecommerce-multichannel-best-general-2/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/ecommerce-multichannel-transactional-general/results",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-marketing-ads/rankings",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-marketing-ads/matrix",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-marketing-ads/questions",
+   "status": 200
+  },
+  {
+   "path": "/questions/ad-platforms-deliver-results-small-budget-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/marketing-ads-best-general/results",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ai-writing/rankings",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ai-writing/matrix",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ai-writing/questions",
+   "status": 200
+  },
+  {
+   "path": "/questions/ai-writing-assistants-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/ai-tools-marketing-copy-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ai-image/rankings",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ai-image/matrix",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ai-image/questions",
+   "status": 200
+  },
+  {
+   "path": "/questions/ai-image-tools-beginners-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/ai-image-best-general-2/results",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ai-video/rankings",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ai-video/matrix",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-ai-video/questions",
+   "status": 200
+  },
+  {
+   "path": "/questions/ai-tools-short-form-video-content-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/ai-video-creation-tools-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-finance-tax/rankings",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-finance-tax/matrix",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-finance-tax/questions",
+   "status": 200
+  },
+  {
+   "path": "/questions/finance-tax-best-general-2/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/tax-software-freelancers-self-employed-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/categories/services-professional-accounting/rankings",
+   "status": 200
+  },
+  {
+   "path": "/categories/services-professional-accounting/matrix",
+   "status": 200
+  },
+  {
+   "path": "/categories/services-professional-accounting/questions",
+   "status": 200
+  },
+  {
+   "path": "/questions/professional-accounting-best-startup-tax/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/professional-accounting-transactional-bookkeeping/results",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-hr-payroll/rankings",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-hr-payroll/matrix",
+   "status": 200
+  },
+  {
+   "path": "/categories/software-hr-payroll/questions",
+   "status": 200
+  },
+  {
+   "path": "/questions/payroll-software-small-businesses-ko/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/hr-payroll-best-general/results",
+   "status": 200
+  },
+  {
+   "path": "/categories/services-freelance/rankings",
+   "status": 200
+  },
+  {
+   "path": "/categories/services-freelance/matrix",
+   "status": 200
+  },
+  {
+   "path": "/categories/services-freelance/questions",
+   "status": 200
+  },
+  {
+   "path": "/questions/freelance-best-general-2/results",
+   "status": 200
+  },
+  {
+   "path": "/questions/freelance-best-general-4/results",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%8A%A4%ED%86%A0%EC%96%B4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/cafe24/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/shopify-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%95%84%EC%9E%84%EC%9B%B9/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%BF%A0%ED%8C%A1/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%9D%BC%EC%9D%B4%EB%B8%8C-%EC%87%BC%ED%95%91/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%87%BC%ED%95%91%EB%9D%BC%EC%9D%B4%EB%B8%8C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/woocommerce-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/wix-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/framer-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/squarespace-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/webflow-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/hostinger-ai-website-builder/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%94%8C%EB%A0%88%EC%9D%B4%EC%98%A4%ED%86%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%82%AC%EB%B0%A9%EB%84%B7/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%83%B5%EB%A7%81%EC%BB%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%85%80%EB%A9%94%EC%9D%B4%ED%8A%B8/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9D%B4%EC%A7%80%EC%96%B4%EB%93%9C%EB%AF%BC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%82%AC%EB%B0%A9%EB%84%B7-%EB%AF%B8%EB%8B%88/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%84%A5%EC%8A%A4%ED%8A%B8%EC%97%94%EC%A7%84/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9D%B4%EC%85%80%EB%9F%AC%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/facebook-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/google-ads/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%84%A4%EC%9D%B4%EB%B2%84-%EA%B2%80%EC%83%89%EA%B4%91%EA%B3%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/meta-ads-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%A9%94%ED%83%80/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%A9%94%ED%83%80-%EA%B4%91%EA%B3%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/tiktok-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/chatgpt-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/claude-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/jasper/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/google-gemini/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/grammarly-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/elicit-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%82%AC%EB%9E%8C%EC%9D%B8-ai-%EC%9E%90%EC%86%8C%EC%84%9C-%EC%BD%94%EC%B9%AD/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/paperpal-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/adobe-firefly-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/midjourney-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/ideogram-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/photoroom/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%BA%94%EB%B0%94-canva/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/snow-selfie-app/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%BA%A1%EC%BB%B7/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%97%A4%EC%9D%B4%EC%A0%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/runway-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/opusclip/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/synthesia-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/descript-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/kling-ai/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%B8%8C%EB%A3%A8/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%86%90%ED%83%9D%EC%8A%A4-%EC%95%B1/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%82%BC%EC%A9%9C%EC%82%BC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%99%88%ED%83%9D%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/ssem/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%84%B8%EB%AC%B4%ED%86%B5/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%B0%BE%EC%95%84%EC%A4%98%EC%84%B8%EB%AC%B4%EC%82%AC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9E%90%EB%B9%84%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%86%A0%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%83%9D%EC%8A%A4%ED%99%88%EC%95%A4%EC%95%84%EC%9B%83/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%84%B8%EB%AC%B4%EB%B2%95%EC%9D%B8-%ED%98%9C%EC%9B%80/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%84%B8%EB%AC%B4%EB%B2%95%EC%9D%B8-%EC%97%91%EC%8A%A4%ED%8D%BC%ED%8A%B8/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%8B%A4%EC%86%94/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%81%AC%EB%AA%BD/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%94%8C%EB%A0%89%EC%8A%A4-flex/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9D%B4%EC%B9%B4%EC%9A%B4%ED%8A%B8-erp/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%8E%98%EC%9D%B4%EC%A1%B4-payzen/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%8B%9C%ED%94%84%ED%8B%B0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%89%B4%ED%94%8C%EB%A1%9C%EC%9D%B4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%8F%84%ED%86%A0-%EA%B8%89%EC%97%AC%EA%B4%80%EB%A6%AC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%A8%B8%EB%8B%88%ED%95%80/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/shopl-%EC%83%B5%EC%86%94/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9C%84%EC%8B%9C%EC%BC%93/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%88%A8%EA%B3%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/upwork-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/fiverr-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9B%90%ED%8B%B0%EB%93%9C%EA%B8%B1%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%94%84%EB%A6%AC%EB%AA%A8%EC%95%84/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/toptal-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%AA%A8%EB%91%90%EC%9D%98%EC%B0%BD%EC%97%85/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%8C%90%ED%8C%90%EB%8C%80%EB%A1%9C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%8C%90%ED%8C%90%EB%8C%80%EB%A1%9C-%EC%98%A8%EB%9D%BC%EC%9D%B8-%ED%99%8D%EB%B3%B4-%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B824/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%9D%AC%EB%A7%9D%EB%A6%AC%ED%84%B4%ED%8C%A8%ED%82%A4%EC%A7%80/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%EA%B2%BD%EC%98%81%EC%95%88%EC%A0%95-%EB%B0%94%EC%9A%B0%EC%B2%98/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EA%B2%BD%EC%98%81%EC%95%88%EC%A0%95%EB%B0%94%EC%9A%B0%EC%B2%98/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%98%A8%EB%9D%BC%EC%9D%B8-%ED%8C%90%EB%A1%9C%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%EC%A0%95%EC%B1%85%EC%9E%90%EA%B8%88-%EC%86%8C%EC%A7%84%EA%B3%B5/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/k-startup/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%B0%BD%EC%97%85%EC%A7%84%ED%9D%A5%EC%9B%90/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5%EC%A7%84%ED%9D%A5%EA%B3%B5%EB%8B%A8-%EC%86%8C%EC%A7%84%EA%B3%B5/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%87%BC%ED%94%BC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/ebay-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%8B%9D%EC%8A%A4%EC%83%B5/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%BF%A0%ED%8C%A1-%EB%9D%BC%EC%9D%B4%EB%B8%8C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EA%B7%B8%EB%A6%BD-grip/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/youtube-shopping/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/musinsa-live/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/29cm-%EC%9D%B4%EA%B5%AC%EB%9D%BC%EC%9D%B4%EB%B8%8C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EA%B7%B8%EB%A6%BD-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EC%BB%A4%EB%A8%B8%EC%8A%A4-%ED%94%8C%EB%9E%AB%ED%8F%BC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/ecwid-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/square-online-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/gumroad-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/coupang-marketplace/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%BF%A0%ED%8C%A1-%EC%9C%99/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%97%90%EC%9D%B4%EB%B8%94%EB%A6%AC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/hostinger-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%B9%8C%EB%8D%94/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/hix-ai/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/godaddy-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%B9%8C%EB%8D%94/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%95%84%EC%9E%84%EC%9B%B9-ai/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/wix-adi/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9B%A8%EC%9D%B4%EB%B8%8C%EC%98%A8-product/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/blink-ai-website-builder/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%AA%A8%EB%91%90%EC%9D%98%EC%82%AC%EC%9D%B4%ED%8A%B8/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/wordpress-com/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/carrd/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/wordpress-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%98%B8%EC%8A%A4%ED%8C%85%EA%B1%B0-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%B9%8C%EB%8D%94/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%85%80%EB%9F%AC%ED%85%8C%EC%9D%B4%EB%B8%94/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%85%80%EB%9F%AC%EC%8A%A4-e-commerce-management-software/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%85%80%EB%9F%AC%ED%97%88%EB%B8%8C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%B9%84%EC%A0%AC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%85%80%EB%B2%84%EB%94%94/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%83%B5%ED%94%8C%EB%A7%81/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%8F%84%EB%A7%A4%EB%A7%A4-%EC%8A%A4%ED%94%BC%EB%93%9C%EA%B3%A0%EC%A0%84%EC%86%A1%EA%B8%B0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%AA%A8%ED%88%AC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%8F%84%EB%A7%A4%ED%86%A0%ED%94%BC%EC%95%84/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%98%A4%EB%84%88%ED%81%B4%EB%9E%9C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%84%A4%EC%9D%B4%EB%B2%84-%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%8A%A4%ED%86%A0%EC%96%B4-%EC%BB%A4%EB%A8%B8%EC%8A%A4api/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%BF%A0%ED%8C%A1-wing-open-api/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%83%B5%EB%A7%81%EC%BB%A4-free/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%82%AC%EB%B0%A9%EB%84%B7-%EC%8A%A4%ED%83%80%ED%84%B01/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%83%B5%EB%A7%81%EC%BB%A4-beginner/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%85%80%EB%A1%9C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%B9%B4%ED%8E%9824-%EB%A7%88%EC%BC%93%ED%94%8C%EB%9F%AC%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9B%90%EC%85%80/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%84%A4%EC%9D%B4%EB%B2%84-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/youtube-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/naver-%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%A7%80%EC%97%AD%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%EA%B4%91%EA%B3%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%89%AC%EC%9A%B4%EA%B4%91%EA%B3%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%84%A4%EC%9D%B4%EB%B2%84-%EA%B4%91%EA%B3%A0-%ED%8C%8C%EC%9B%8C%EB%A7%81%ED%81%AC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%8B%B9%EA%B7%BC%EB%A7%88%EC%BC%93-%EA%B4%91%EA%B3%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%8C%8C%EC%9B%8C%EB%A7%81%ED%81%AC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%84%A4%EC%9D%B4%EB%B2%84-%EC%A7%80%EC%97%AD%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%EA%B4%91%EA%B3%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%8B%B9%EA%B7%BC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%8B%B9%EA%B7%BC-%EB%B9%84%EC%A6%88%ED%94%84%EB%A1%9C%ED%95%84/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%84%A4%EC%9D%B4%EB%B2%84-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%8A%A4-%EA%B4%91%EA%B3%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%8B%B9%EA%B7%BC-%EA%B4%91%EA%B3%A0-%ED%94%BC%EB%93%9C-%EA%B4%91%EA%B3%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%B9%B4%EC%B9%B4%EC%98%A4-%EC%9A%B0%EB%A6%AC%EB%A7%A4%EC%9E%A5-%EC%95%8C%EB%A6%AC%EA%B8%B0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%A9%94%ED%83%80-%EA%B4%91%EA%B3%A0-%EA%B4%80%EB%A6%AC%EC%9E%90/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%84%A4%EC%9D%B4%EB%B2%84-%EB%B8%94%EB%A1%9C%EA%B7%B8/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1-%EC%B1%84%EB%84%90/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%A4%BC%ED%8A%BC-wrtn/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/copy-ai-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/sudowrite-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/writesonic-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/rytr-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/claude-fable-5-2-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/perplexity-ai/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/manus-ai/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/anyword-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/photoshop-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/flair-ai-product-photography-software/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/dall-e-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/gpt-image-3/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/nano-banana-google-gemini-image-model/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/canva-ai-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/claid-ai/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/rawshot/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/modelverse-ai/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/pebblely/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/pixelcut-product-studio/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/pixelcut/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%93%9C%EB%9E%A9%EC%95%84%ED%8A%B8/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/morphic-ai-video-workflow-platform/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%A0%9C%EB%94%94%ED%84%B0-ai/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%94%BC%EB%93%A4%EB%A6%AC-ai-%EC%83%81%ED%92%88-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%83%9D%EC%84%B1-%ED%88%B4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%8A%A4%ED%83%80%EC%9D%BC%EB%A3%B8-%EB%A7%88%EC%BC%80%ED%8C%85-%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/adobe-premiere-pro-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/invideo-ai-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%95%8C%ED%8C%8C%EC%BB%B7/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%94%BC%EC%B9%B4%ED%81%B4%EB%A6%BD-ai-%EB%8F%84%EA%B5%AC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/vizard-ai-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/klap-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%94%BC%EC%B9%B4%ED%81%B4%EB%A6%BD-fikaclip/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%88%8F%EC%B8%A0%EC%9B%A8%EC%9D%B4%EB%B8%8C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%95%84%EB%AA%A8%EB%9D%BC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/supershorts/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9C%84%EC%BB%B7/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/google-veo-3-1-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/kling-4-5-preview/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/kling-3-0-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/google-flow-ai-filmmaking-tool/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/veo/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/runway-gen-4-5/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/pika-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/luma-ai/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/runway-gen-4-gen-4-5/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/pixverse/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/openai-sora-%EA%B3%84%EC%97%B4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9C%84%ED%83%9D%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%96%BC%EB%A7%88/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EA%B2%BD%EB%A6%AC%EB%82%98%EB%9D%BC-%EB%B2%A0%EC%9D%B4%EC%A7%81/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%82%BC%EC%A9%9C%EC%82%BC-%EA%B0%9C%EC%9D%B8%EC%82%AC%EC%97%85%EC%9E%90-%EC%84%B8%EB%AC%B4-%EC%84%9C%EB%B9%84%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%99%88%ED%83%9D%EC%8A%A4-%EC%84%B8%EA%B8%88%EB%B9%84%EC%84%9C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9D%B4%EC%A7%80%EC%83%B5-%EC%9E%90%EB%8F%99%EC%9E%A5%EB%B6%80/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9D%B4%EC%A7%80%EC%83%B5/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/taxeasy/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%A0%88%EC%84%B8%EB%A1%9C%EB%B4%87/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%AA%A8%EB%B0%94%EC%9D%BC%ED%83%9D%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/freetaxusa-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%B9%84%EC%A6%88%EB%84%B5/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EA%B5%AD%EC%84%B8%EC%B2%AD-%EC%9B%90%ED%81%B4%EB%A6%AD-%ED%99%98%EA%B8%89/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%84%B8%EB%AC%B4%EC%82%AC%EB%9E%91/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%83%9D%EC%8A%A4%EC%9E%87/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%95%9C%EA%B5%AD%EC%84%B8%EB%AC%B4%EC%82%AC%ED%9A%8C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%84%B8%EB%AC%B4%EB%B2%95%EC%9D%B8-%EC%84%BC%ED%8A%B8%EB%A6%AD-%EB%B0%8F-%EB%8F%84%EC%99%80%EC%A4%98%EC%83%81%EC%86%8D-%EC%84%9C%EB%B9%84%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%95%9C%EC%9C%A8-%EC%84%B8%EB%AC%B4%EB%B2%95%EC%9D%B8/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%8B%A4%EC%9B%90%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%BB%A4%EB%84%A5%ED%8A%B8-%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%84%B8%EB%AC%B4%ED%86%A1/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84-%EC%84%B8%EC%95%84/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%9A%8C%EA%B3%84%EB%B2%95%EC%9D%B8-%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%81%AC%EB%A6%AC%EC%97%90%EC%9D%B4%ED%8B%B0%EB%B8%8C-%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4-creative-partners/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%8B%A0%EC%8A%B9%EC%84%B8%EB%AC%B4%EB%B2%95%EC%9D%B8/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%82%BC%EC%9D%BC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%82%BC%EC%A0%95/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%95%88%EC%A7%84/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%91%90%EB%9E%80-%EC%8A%A4%ED%83%80%ED%8A%B8%EC%97%85-%EC%BC%80%EC%96%B4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%A7%88%EC%9D%BC%EC%8A%A4%ED%86%A4-organization/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%9C%98%EC%9B%90%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EA%B5%AD%EC%84%B8%EC%83%81%EB%8B%B4%EC%84%BC%ED%84%B0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%A1%9C%EB%8E%80%EC%84%B8%EB%AC%B4%EB%B2%95%EC%9D%B8-%EC%84%B8%EB%AC%B4%EA%B8%B0%EC%9E%A5-lite/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9D%BC%EB%93%B1%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84%EC%82%AC%EB%AC%B4%EC%86%8C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84%EC%9D%B4%EB%AC%B8/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%95%88%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%84%B8%EB%AC%B4%ED%9A%8C%EA%B3%84%EB%AC%B4%EC%A7%84/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EA%B0%95%EB%82%A8-%EC%84%B8%EB%AC%B4%EC%82%AC-%EC%B6%94%EC%B2%9C-%EC%82%AC%EC%97%85%EC%84%B1%EC%9E%A5%ED%8C%8C%ED%8A%B8%EB%84%88/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%84%9C%EC%9A%B8-%EB%8F%99%EC%9E%91%EA%B5%AC-%EC%84%B8%EB%AC%B4%EA%B8%B0%EC%9E%A5%EB%A3%8C-%EC%84%B8%EB%AC%B4%EC%82%AC-%EC%B6%94%EC%B2%9C-taxly-kr/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/wehago/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/gusto-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/celery-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9B%94%EB%B4%89%EC%9D%B4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%B9%84%EC%A6%88%EC%94%A8-4%EB%8C%80%EB%B3%B4%ED%97%98-%EC%97%85%EB%AC%B4-%EC%84%9C%EB%B9%84%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%B3%B4%EC%8A%A4%EB%AA%AC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%8F%84%ED%86%A0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%96%BC%EB%A7%88%EC%97%90%EC%9A%94-erp/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%95%84%EC%9D%B4%ED%80%98%EC%8A%A4%ED%8A%B8-%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8-%EA%B2%BD%EC%98%81%EA%B4%80%EB%A6%AC-%EC%95%B1/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9D%B4%EC%A7%80%EB%85%B8%EB%AC%B4-%EA%B8%89%EC%97%AC%EA%B4%80%EB%A6%AC-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%98%88%EC%8A%A4%ED%8F%BC-%EA%B8%89%EC%97%AC%EA%B4%80%EB%A6%AC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9E%A5%EB%B6%80%ED%86%A1/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%96%BC%EB%A7%88-ai-erp/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/staffmanager/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/flex-mini/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%98%88%EC%8A%A4%ED%8F%BC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%8E%98%EC%9D%B4%ED%88%B4%EC%A6%88/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%98%88%EC%8A%A4%ED%8F%BC-%EA%B8%89%EC%97%AC%EA%B4%80%EB%A6%AC-%EC%97%91%EC%85%80/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%B9%84%EC%A6%88%ED%8F%BC-%EA%B8%89%EC%97%AC%EA%B4%80%EB%A6%AC-%EC%84%9C%EC%8B%9D/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%ED%8C%8C%EB%A1%9C%EC%8A%A4-erp/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EA%B7%B8%EB%9E%9C%ED%84%B0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9C%84%ED%94%BC%EC%8A%A4/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/ejl-%EA%B8%89%EC%97%AC%EA%B4%80%EB%A6%AC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%A9%94%EB%94%94%ED%94%8C%EB%A1%9C%EC%9A%B0/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%8A%AC%EA%B8%B0%EB%A1%9C%EC%9A%B4-%EC%9D%B8%EC%82%AC%EC%83%9D%ED%99%9C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%86%8C%EC%8B%B1/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/contra-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/freelancer-com-2/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%9D%B4%EB%9E%9C%EC%84%9C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%82%AC%EB%9E%8C%EC%9D%B8-%EA%B8%B1/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EB%85%B8%ED%94%BC/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EA%B7%B8%EB%A6%BF%EC%A7%80-%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4-%EA%B0%9C%EB%B0%9C-%EC%97%90%EC%9D%B4%EC%A0%84%EC%8B%9C/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%BA%90%EC%8A%A4%ED%8C%85%EC%97%94/overview",
+   "status": 200
+  },
+  {
+   "path": "/entities/%EC%96%B4%EB%8B%88%EC%8A%A4%ED%8A%B8%ED%8C%A8%EB%B0%80%EB%A6%AC-%EA%B0%9C%EB%B0%9C-%EC%97%85%EC%B2%B4/overview",
+   "status": 200
+  }
+ ]
+}

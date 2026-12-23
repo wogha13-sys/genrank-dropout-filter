@@ -1,0 +1,152 @@
+{% extends "base.html" %}
+{% macro reason_li(x) %}
+<li>
+  <strong>{{ x.text }}</strong>
+  <span class="rule">기준: {{ x.label }}</span>
+  {% if x.fix_value is defined and x.fix_label %}
+  <button type="button" class="fix" data-field="{{ x.field }}" data-value="{{ x.fix_value }}">{{ x.fix_label }}로 바꿔보기</button>
+  {% endif %}
+</li>
+{% endmacro %}
+
+{% macro tools_line(tools) %}
+{% if tools %}
+<div class="tools-line">
+  <span class="tl-label">준비 도구</span>
+  {% for t in tools %}
+  <span class="tl-item"><a href="{{ u('/tools/' ~ t.key ~ '.html') }}">{{ t.name }}</a> 1위 <a href="{{ u(t.top1.url) }}">{{ t.top1.name }}</a> <span class="tl-note">6곳 중 {{ t.top1.mentioned_surfaces }}곳 언급</span></span>
+  {% endfor %}
+</div>
+{% endif %}
+{% endmacro %}
+
+{% block main %}
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">2027 지원사업 · 신청 전 자가점검</p>
+    <h1>신청서 쓰기 전에,<br><span class="stamp-inline">탈락</span>부터 겁니다.</h1>
+    <p class="lead">나이·지역·업종·창업연차·통신판매업·연매출·자부담 가능액, 일곱 가지만 고르면 <strong>2027 주요 지원사업 18개</strong>를 <strong>① 탈락 사유 → ② 실제 나갈 현금 → ③ 준비할 도구</strong> 순으로 걸러 냅니다.</p>
+    <ul class="hero-facts">
+      <li><span class="hf-num">18</span><span class="hf-label">지원사업·메뉴</span></li>
+      <li><span class="hf-num">7</span><span class="hf-label">입력 조건</span></li>
+      <li><span class="hf-num">6</span><span class="hf-label">GenRank.com AI 측정 패널</span></li>
+      <li><span class="hf-num">{{ week }}</span><span class="hf-label">GenRank 측정 주차</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="filter-wrap" id="filter" aria-labelledby="filter-title">
+  <div class="wrap">
+    <form id="filter-form" class="filter" novalidate>
+      <div class="filter-head">
+        <h2 id="filter-title">내 조건 7개</h2>
+        <p>고르면 바로 아래 결과가 다시 계산됩니다. 조건은 주소 링크에 담겨 공유할 수 있습니다.</p>
+      </div>
+      {% for f in categories %}
+      <fieldset class="field" data-field="{{ f.key }}">
+        <legend><span class="no">{{ f.no }}</span>{{ f.label }}</legend>
+        <div class="opts">
+          {% for o in f.options %}
+          <label class="opt"><input type="radio" name="{{ f.key }}" value="{{ o.value }}" {% if demo[f.key] == o.value %}checked{% endif %}><span>{{ o.label }}</span></label>
+          {% endfor %}
+        </div>
+      </fieldset>
+      {% endfor %}
+      <div class="filter-actions">
+        <button type="button" id="btn-copy" class="btn">조건 링크 복사</button>
+        <button type="button" id="btn-reset" class="btn btn-quiet">예시 조건으로 되돌리기</button>
+        <span id="copy-status" class="copy-status" role="status" aria-live="polite"></span>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="results wrap" id="results" aria-labelledby="results-title">
+  <div class="results-head">
+    <p class="results-demo" id="demo-label">{{ demo_label }}</p>
+    <h2 id="results-title">조건 결과</h2>
+    <p class="results-counts" id="results-counts">탈락 <b>{{ counts.fail }}</b> · 조건부 <b>{{ counts.caution }}</b> · 도전 가능 <b>{{ counts.pass }}</b> <span class="of">/ 18개 사업</span></p>
+  </div>
+
+  <div id="results-body">
+    {% for g in ['fail', 'caution', 'pass'] %}
+    <section class="group group-{{ g }}" id="group-{{ g }}">
+      <h3 class="group-title">
+        <span class="stamp {{ g }}">{{ {'fail':'탈락','caution':'조건부','pass':'도전 가능'}[g] }}</span>
+        <span class="gt-text">{{ {'fail':'탈락부터 — 신청서 쓰기 전에 접어도 되는 사업','caution':'조건부 — 자격은 맞지만 확인할 것이 남은 사업','pass':'도전 가능 — 입력하신 조건에서 탈락 사유가 없는 사업'}[g] }}</span>
+        <span class="gt-count">{{ rows_ctx[g]|length }}</span>
+      </h3>
+      {% if rows_ctx[g] %}
+      <ol class="rows">
+        {% for ctx in rows_ctx[g] %}
+        <li class="row row-{{ g }}" data-slug="{{ ctx.p.slug }}">
+          <div class="row-main">
+            <div class="row-title">
+              <a href="{{ u(ctx.p.url|default('/programs/' ~ ctx.p.slug ~ '.html')) }}">{{ ctx.p.name }}</a>
+              <span class="timing timing-{{ ctx.p.status.state }}">{{ ctx.p.status.label }}</span>
+            </div>
+            <p class="row-org">{{ ctx.p.org }} · {{ ctx.p.year }}</p>
+            {% if g == 'fail' %}
+            <ul class="reasons">
+              {% for x in ctx.fails %}{{ reason_li(x) }}{% endfor %}
+            </ul>
+            {% elif g == 'caution' %}
+            <ul class="reasons reasons-warn">
+              {% for x in ctx.warns %}{{ reason_li(x) }}{% endfor %}
+            </ul>
+            {% else %}
+            <p class="row-note">{{ ctx.short_note }}</p>
+            {% endif %}
+            {% if g != 'fail' %}{{ tools_line(ctx.tools) }}{% endif %}
+          </div>
+          <div class="row-money">
+            <span class="m-label">실부담 현금</span>
+            <span class="m-val">{{ ctx.r.cost.main }}</span>
+            <span class="m-sub">{{ ctx.r.cost.sub }}</span>
+            <a class="row-more" href="{{ u('/programs/' ~ ctx.p.slug ~ '.html') }}">{{ ctx.p.name }} 자세히 →</a>
+          </div>
+        </li>
+        {% endfor %}
+      </ol>
+      {% else %}
+      <p class="empty">이 조건에서는 해당하는 사업이 없습니다.</p>
+      {% endif %}
+    </section>
+    {% endfor %}
+
+    <section class="combo" id="combo">
+      <h3>판판대로 8개 메뉴 조합 — 연 600만 원 한도</h3>
+      <p class="combo-lead">선정평가 순서(2026년 안내)대로 정부지원금 단가를 합산했습니다. 모두 70점 이상으로 통과했다고 가정하면 <strong>{{ combo.used|eok }} 사용, {{ combo.remaining|won_exact }} 남음</strong>. 한도를 넘긴 뒤 순서의 메뉴는 자동 탈락 처리됩니다.</p>
+      <div class="table-scroll">
+      <table class="combo-table">
+        <thead><tr><th scope="col">평가 순서</th><th scope="col">메뉴</th><th scope="col">정부지원금</th><th scope="col">내 조건</th><th scope="col">합산 결과</th></tr></thead>
+        <tbody>
+        {% for row in combo.rows %}
+          <tr class="{% if row.exceed %}exceed{% endif %}">
+            <td data-label="순서">{{ row.order }}</td>
+            <td data-label="메뉴"><a href="{{ u('/programs/' ~ row.slug ~ '.html') }}">{{ row.name }}</a></td>
+            <td data-label="정부지원금" class="num">{{ row.gov|won_exact }}</td>
+            <td data-label="내 조건">{{ {'fail':'탈락','caution':'조건부','pass':'도전 가능'}[row.group] }}</td>
+            <td data-label="합산 결과">{% if not row.mine %}<span class="muted">대상 아님</span>{% elif row.take %}<strong>합산 {{ row.cum_after|won_exact }}</strong>{% else %}<strong class="bad">한도 초과 — 자동 탈락 예상</strong>{% endif %}</td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      </div>
+      <p class="combo-note">SNS 마케팅(247.5만 원)은 2026년 별도 차수(7.29~8.12)에 평가돼 위 순서에서 뺐습니다. 실제 평가 순서·일정·한도는 2027년 공고에서 달라질 수 있습니다.</p>
+    </section>
+  </div>
+
+  <aside class="aware-strip" aria-label="GenRank.com 데이터에서 나온 것">
+    <p class="kicker">GenRank.com 데이터에서 나온 것</p>
+    <h2>AI 6곳에 ‘지원사업’을 물으면, 4주간 {{ program_mentions_total }}번 나왔습니다</h2>
+    <p>지원사업·플랫폼 엔티티 {{ program_entities_count }}개가 최근 4주 AI 6곳 답변에서 언급된 건 모두 <strong>{{ program_mentions_total }}건</strong>. 같은 기간 <strong>‘스마트스토어’ 한 브랜드</strong>가 이커머스 플랫폼 카테고리에서만 <strong>{{ smartstore_mentions }}건</strong>(측정 {{ smartstore_trials }}건 중) 언급됐습니다.</p>
+    <p class="aware-links"><a href="{{ u('/insights/ai-support-awareness.html') }}">AI가 본 지원사업 표 보기 →</a> <span class="sep">·</span> <a href="{{ u('/tools/') }}">AI 6곳이 추천한 준비 도구 →</a></p>
+  </aside>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ u('/assets/data.js') }}"></script>
+<script src="{{ u('/assets/app.js') }}" defer></script>
+{% endblock %}

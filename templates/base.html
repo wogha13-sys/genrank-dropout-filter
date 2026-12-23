@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="탈락 필터">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:image" content="{{ og_image }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ title }}">
+<meta name="twitter:description" content="{{ description }}">
+<meta name="twitter:image" content="{{ og_image }}">
+<link rel="icon" href="{{ u('/assets/favicon.svg') }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ u('/assets/style.css') }}">
+{% block head %}{% endblock %}
+</head>
+<body class="{{ body_class|default('') }}">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="{{ u('/') }}" aria-label="탈락 필터 홈">
+      <span class="brand-mark" aria-hidden="true">탈</span><span class="brand-text">탈락 필터</span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="{{ u('/') }}" {% if nav == 'home' %}aria-current="page"{% endif %}>필터</a>
+      <a href="{{ u('/programs/') }}" {% if nav == 'programs' %}aria-current="page"{% endif %}>지원사업 18개</a>
+      <a href="{{ u('/tools/') }}" {% if nav == 'tools' %}aria-current="page"{% endif %}>준비 도구</a>
+      <a href="{{ u('/insights/ai-support-awareness.html') }}" {% if nav == 'insights' %}aria-current="page"{% endif %}>AI가 본 지원사업</a>
+      <a href="{{ u('/about.html') }}" {% if nav == 'about' %}aria-current="page"{% endif %}>방법과 출처</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+{% block main %}{% endblock %}
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <p class="attr"><strong>출처: GenRank.com</strong> — <a href="https://www.genrank.com" rel="noopener" target="_blank">genrank.com</a> API v2({{ week }} 주차 · 방법론 v{{ methodology }})에서 {{ fetched_date }}에 받았습니다. <a href="{{ u('/about.html') }}">방법과 출처</a></p>
+    <p class="small">지원사업 조건·금액은 공개 공고문을 {{ today }} 기준으로 정리한 참고값입니다. 최종 자격·금액·일정은 사업별 공고 원문에서 확인하세요. 이 서비스는 GenRank.com의 보증을 받지 않습니다.</p>
+    <p class="small foot-links"><a href="{{ u('/programs/') }}">지원사업 18개</a> · <a href="{{ u('/tools/') }}">준비 도구 11개</a> · <a href="{{ u('/insights/ai-support-awareness.html') }}">AI가 본 지원사업</a> · <a href="https://www.genrank.com/ko-kr/contest" rel="noopener" target="_blank">GenRank.com 공모전</a></p>
+  </div>
+</footer>
+{% block scripts %}{% endblock %}
+</body>
+</html>

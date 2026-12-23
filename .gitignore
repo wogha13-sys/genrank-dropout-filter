@@ -1,0 +1,10 @@
+# API 키·개인 파일은 저장소에 넣지 않는다
+.env
+.env.*
+*.pem
+__pycache__/
+*.pyc
+.pytest_cache/
+review-shots/
+node_modules/
+.local/
