@@ -1,0 +1,43 @@
+name: Weekly GenRank.com refresh (월·수 05:30 KST)
+
+on:
+  schedule:
+    # 20:30 UTC 일·화 = 05:30 KST 월·수. (일요일 KST는 한도가 낮으므로 월요일에 받는다)
+    - cron: "30 20 * * 0,2"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install Jinja2 Pillow
+      - name: Fetch new week, rebuild, commit if changed
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_BASE: ${{ vars.SITE_BASE }}
+        run: |
+          if [ -z "$GENRANK_API_KEY" ]; then
+            echo "GENRANK_API_KEY Secret이 없어 건너뜁니다. 저장소 Settings → Secrets에 추가하세요."
+            exit 0
+          fi
+          python3 scripts/fetch_genrank.py --stage base --refresh
+          python3 scripts/fetch_genrank.py --stage entities --limit 400
+          if [ -n "$SITE_URL" ]; then export SITE_URL; fi
+          python3 build.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/genrank_cache.json data/fetch_log.json dist
+          if git diff --cached --quiet; then
+            echo "새 주차 데이터 없음 — 커밋하지 않습니다."
+          else
+            git commit -m "chore: GenRank.com 주간 데이터 갱신 ($(TZ=Asia/Seoul date +%F))"
+            git push
+          fi
