@@ -12,7 +12,7 @@ GenRank.com 개발 트랙 공모전(참가 번호 `0547`, 공개 이름 `패씨L
 
 한 줄: **“지원사업은 조건으로 거르고, 실행 도구는 AI 6곳이 실제로 추천한 것으로.”**
 
-- 배포 사이트: (배포 후 주소 기입)
+- 배포 사이트: https://wogha13-sys.github.io/genrank-dropout-filter/
 - 데모 영상: (제출 후 주소 기입)
 - 공모전: https://www.genrank.com/ko-kr/contest
 
@@ -42,7 +42,7 @@ data/genrank_cache.json       API 응답 캐시 (2026-12-20 주차, 방법론 v7
 data/programs.json            지원사업 18개: 자격 체크 규칙·실부담 계산·출처
 data/workflows.json           지원사업 ↔ 준비 도구 카테고리 연결
 templates/                    base + 10개 템플릿
-static/                       style.css, app.js(브라우저 필터 엔진), favicon.svg
+static/                       style.css, app.js(브라우저 필터 엔진), favicon.svg, fonts/(OG 이미지용 Noto Sans KR 서브셋·OFL)
 tests/test_rules.py           규칙 엔진 단위 테스트 (10개)
 tests/e2e_check.py            Chromium(Playwright) 화면·인터랙션·링크 점검 (40+ 항목)
 tests/parity_check.py         Python 엔진 ↔ JS 엔진 30개 조건 대조
